@@ -9,7 +9,7 @@
        (sort-by val)
        reverse
        (take 3)
-       (map first)
+       (map key)
        (reduce *)))
 
 (defn part2 []
@@ -17,5 +17,5 @@
        frequencies
        (sort-by val)
        (take 3)
-       (map first)
+       (map key)
        (reduce *)))
