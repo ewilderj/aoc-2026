@@ -4,6 +4,8 @@
 
 (def prg (str/trim (aoc/puzzle-data "day02")))
 
+(def places (zipmap "roygbv" (range)))
+
 ;; naive computation of distance
 (defn distance [cur nxt]
   (let [d (- (places nxt) (places cur))]
