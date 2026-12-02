@@ -30,7 +30,7 @@
 (defn use-up [inventory c]
   (let [n (inventory c)]
     (conj (dissoc inventory c)
-          (if (> n 1) {c (dec n)} ))))
+          (if (> n 1) {c (dec n)} nil))))
 
 ;; find the next best instruction to choose
 (defn max-choice [inventory cur]
