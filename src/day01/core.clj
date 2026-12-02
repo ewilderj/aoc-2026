@@ -4,7 +4,18 @@
 (def n (aoc/puzzle-ints "day01"))
 
 (defn part1 []
-  (reduce * (map first (take 3 (reverse (sort-by last (frequencies n)))))))
+  (->> n
+       frequencies
+       (sort-by val)
+       reverse
+       (take 3)
+       (map first)
+       (reduce *)))
 
 (defn part2 []
-  (reduce * (map first (take 3 (sort-by last (frequencies n))))))
+  (->> n
+       frequencies
+       (sort-by val)
+       (take 3)
+       (map first)
+       (reduce *)))
