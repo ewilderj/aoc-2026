@@ -54,8 +54,7 @@
                           (grid [(- x2 b) (+ y2 a)])))))))
 
 (defn pairwise-scan [grid find-squares-fn]
-  (loop [points grid
-         tally 0]
+  (loop [points grid tally 0]
     ;; note: can't use 'rest' with sorted-set so we use 'disj <first>'
     (let [p (first points) r (disj points p)]
       (if (empty? points) tally
